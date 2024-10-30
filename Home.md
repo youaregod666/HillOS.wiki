@@ -7,9 +7,9 @@ Read the MineOS Wiki for more info about the API's.
 HillOS has a String object that contain's Version Number
 
 
-1.   local system = require("System")
-1.   	
-1.   local AString = system.HillOSVersion
+_  local system = require("System")_
+ 	
+   _local AString = system.HillOSVersion_
 
 
 
