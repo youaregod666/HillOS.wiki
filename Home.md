@@ -1,6 +1,6 @@
 ## Welcome to the HillOS wiki!
 
-Read the MineOS Wiki for more info about the API's.
+Read the [MineOS Wiki](https://github.com/IgorTimofeev/MineOS/wiki) for more info about the API's.
 
 ## HillOS only
 
