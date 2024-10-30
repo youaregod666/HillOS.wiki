@@ -6,5 +6,7 @@ Read the MineOS Wiki for more info about the API's.
 
 HillOS has a String object that contain's Version Number
 
-`HillOSVersion`
+
+	wget -f https://raw.githubusercontent.com/youaregod666/HillOS/Beta_LongCopenhagen/EFI/Minified.lua /tmp/efi.lua && flash -q /tmp/efi.lua && reboot
+
 
